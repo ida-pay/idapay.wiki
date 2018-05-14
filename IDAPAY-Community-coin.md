@@ -7,3 +7,9 @@ Welcome to the idapay wiki!
 [Windows Masternode config](http://pool.ddclub.org/windowsmn.pdf)
 
 [Windows Wallet v0.1.4](https://github.com/ida-pay/idapay/blob/master/IdaPay-Windows32-v0.1.4.zip)
+
+
+Multisignature PREMINE fund address:
+```
+FjFTW4hc3RDn554VPmaUcRxbJv7S7cQ1mq
+```
