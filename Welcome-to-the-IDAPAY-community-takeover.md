@@ -12,6 +12,8 @@ Here is a list of what need to be done properly, but not necessarily in this ord
 
 [X] Fork of idapay github to https://github.com/ida-pay/
 
+[-] Gain control of idapay github github.com/idapay/
+
 [-] Gain control of idapay website https://idapay.website/
 
 [X] NEW idapay domain https://idapay.org/
