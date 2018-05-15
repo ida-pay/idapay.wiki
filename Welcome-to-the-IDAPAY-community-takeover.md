@@ -8,7 +8,7 @@ Here is a list of what need to be done properly, but not necessarily in this ord
 
 [X] Put out an initial announcement of the takeover
 
-[ ] setting up a multisig address for the premine funds
+[X] setting up a multisig address for the premine funds
 
 [X] Fork of idapay github to https://github.com/ida-pay/
 
