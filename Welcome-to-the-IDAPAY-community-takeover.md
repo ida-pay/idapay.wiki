@@ -20,7 +20,9 @@ Here is a list of what need to be done properly, but not necessarily in this ord
 
 [ ] Webdesign of https://idapay.org/
 
-[ ] Gain control of idapay Twitter https://twitter.com/idacrypto
+[-] Gain control of idapay Twitter https://twitter.com/idacrypto
+
+[ ] Create new idapay Twitter https://twitter.com/ida???
 
 [ ] Gain control of idapay ANN tread at https://bitcointalk.org/index.php?topic=3012873.320
 
