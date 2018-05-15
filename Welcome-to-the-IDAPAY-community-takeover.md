@@ -42,7 +42,7 @@ Here is a list of what need to be done properly, but not necessarily in this ord
 
 [ ] Set up Discord Bot
 
-[ ] Discord auto translator
+[X] Discord translator Bot
 
 [ ] Discord Tipping bot?
 
