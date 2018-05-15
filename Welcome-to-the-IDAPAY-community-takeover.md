@@ -16,9 +16,9 @@ Here is a list of what need to be done properly, but not necessarily in this ord
 
 [-] Gain control of idapay website https://idapay.website/
 
-[X] NEW idapay domain https://idapay.org/
+[X] NEW idapay domain http://idapay.org/
 
-[ ] Webdesign of https://idapay.org/
+[ ] Webdesign of http://idapay.org/
 
 [-] Gain control of idapay Twitter https://twitter.com/idacrypto
 
