@@ -5,6 +5,7 @@ Here is a preliminary mockup of the community takeover of IDAPAY.
 Here is a list of what need to be done properly, but not necessarily in this order.
 
 [X] Gain admin rights to Discord https://discord.gg/t3VnmDk
+    NEW DISCORD: https://discord.gg/afVfFNG
 
 [X] Put out an initial announcement of the takeover
 
