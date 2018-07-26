@@ -13,3 +13,5 @@ Multisignature PREMINE fund address:
 ```
 FjFTW4hc3RDn554VPmaUcRxbJv7S7cQ1mq
 ```
+
+ NEW DISCORD: https://discord.gg/afVfFNG
